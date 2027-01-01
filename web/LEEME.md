@@ -19,6 +19,16 @@ Dirección de cada una: `https://raw.githubusercontent.com/Guaicaipuropop/imagen
 - Caducan: `convenciones-de-tatuajes-en-espana` y su ficha de datos (2027), y las cifras de sueldos (2026).
 - El 7,02 de `como-monetizar-un-juego` es la cuenta exacta de lo que la guía redondea a «unos 7 €».
 
+## Qué falta por poner (comprobado el 1 de enero a las 19:05)
+
+Están listos los 84 del encargo, y todos siguen en `web/`.
+
+- **28 imágenes que la web ya tiene.** Son las de redes con la franja recortada. Aquí están redibujadas para la web: color de la página, letra de 56 px o más y sin el nombre de la guía al pie. Conviene cambiarlas por estas. Como las imágenes se guardan 30 días en el navegador, necesitan un nombre nuevo (por ejemplo `pay-to-win-2.jpg`) antes de pasar por `herramientas/carteles.py`, y el mismo nombre en `codigo/carteles.py`.
+  - `emprender-2` es aquí `caso-lollipop-flats`, y `emprender-3` es `caso-santo-camaro`.
+  - Ojo: `emprender-2` y `emprender-3` ya están usados, así que `emprender` necesita otro nombre.
+  - `director-creativo` cambia de dibujo, así que cambia también su texto alternativo.
+- **58 páginas que aún no tienen cartel.** Entran con el nombre tal cual.
+
 ## web/ · textos alternativos
 
 | Archivo | Texto alternativo |
